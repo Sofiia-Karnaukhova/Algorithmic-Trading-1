@@ -1,5 +1,4 @@
-# SuperTrend + RSI Strategy: Sensitivity, In-Sample/Out-of-Sample and Monte Carlo Analysis (MATLAB)
-Author: Sofiia Karnaukhova (h12322614)
+# SuperTrend + RSI Strategy (MATLAB)
 
 A rule-based long/short trading strategy that combines a volatility-adaptive trend filter (**SuperTrend**, ATR-based) with a momentum filter (**RSI**), plus stop-loss / take-profit exits. The repo contains the full research pipeline around it: parameter sensitivity analysis, in-sample vs. out-of-sample testing with several split schemes, and a forward-looking analysis with Monte Carlo simulation of trade sequences.
 
