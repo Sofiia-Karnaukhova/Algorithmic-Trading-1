@@ -1,6 +1,6 @@
 clear; clc; close all % Sofiia Karnaukhova
 
-adress = '/Users/sofiakarnauhova/Downloads/';
+adress = ''
 
 FTSname = 'DEUTSCHE BANK AG NA ON_Daily.mat';
 % FTSname = 'CONTINENTAL AG ON_Daily.mat';
