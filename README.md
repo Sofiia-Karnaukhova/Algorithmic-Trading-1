@@ -2,7 +2,7 @@
 
 A rule-based long/short trading strategy that combines a volatility-adaptive trend filter (**SuperTrend**, ATR-based) with a momentum filter (**RSI**), plus stop-loss / take-profit exits. The repo contains the full research pipeline around it: parameter sensitivity analysis, in-sample vs. out-of-sample testing with several split schemes, and a forward-looking analysis with Monte Carlo simulation of trade sequences.
 
-Built for the university course *0671 Algorithmic Trading 1* (WU Vienna, Winter Semester 2025), individual project. Tested on daily data of German large-cap stocks (DAX). [https://bach.wu.ac.at/d/mvvz/course/671/25W/]
+Built for the university course *0671 Algorithmic Trading 1* (WU Vienna, Winter Semester 2025), individual project. Tested on daily data of DAX (daily, weekly). [https://bach.wu.ac.at/d/mvvz/course/671/25W/]
 
 > **Scope note.** This is a research / educational project, not a production strategy. Results are in euros per one unit of the stock, are shown without transaction costs unless stated, and should be read together with the [Limitations](#limitations) section.
 
