@@ -6,7 +6,7 @@ A rule-based long/short trading strategy that combines a volatility-adaptive tre
 
 Built for the university course *0671 Algorithmic Trading 1* (WU Vienna, Winter Semester 2025), individual project. Tested on daily data of DAX (daily, weekly). [https://bach.wu.ac.at/d/mvvz/course/671/25W/]
 
-> **Scope note.** This is a research / educational project, not a production strategy. Results are in euros per one unit of the stock, are shown without transaction costs unless stated, and should be read together with the [Limitations](#limitations) section.
+> **Scope note.** This is a research / educational project, just for studying. Results are in euros per one unit of the stock, are shown without transaction costs unless stated, and should be read together with the [Limitations](#limitations) section.
 
 ---
 
