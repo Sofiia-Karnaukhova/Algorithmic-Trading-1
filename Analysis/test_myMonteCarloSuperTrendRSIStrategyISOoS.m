@@ -3,7 +3,7 @@
 clear, clc, close all
 
 % Path to my data
-%adress = eg. :'/Users/sofiakarnauhova/Downloads/';
+%adress = '';
 
 % All 11 shares used from the DAX 30 for the presentation
 %FTSname = 'CONTINENTAL AG ON_Daily.mat';
