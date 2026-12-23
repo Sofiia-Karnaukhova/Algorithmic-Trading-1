@@ -8,7 +8,7 @@ Built for the university course *0671 Algorithmic Trading 1* (WU Vienna, Winter 
 
 > **Scope note.** This is a research / educational project, just for studying. Results are in euros per one unit of the stock, are shown without transaction costs unless stated, and should be read together with the [Limitations](#limitations) section.
 >
-> Project was further enlarged in 6259 Algorithmic Trading II with ML (Random Forest) routing for choice of optimal regime (Uptrend/Downtrend/Sideways) and, based on identified regime, application of appropriate trading algorithm. Further work also includes addition of 50/50 weighted choice between regime results of RF and Gradient Boosted Trees (GBT) for trade-off between accuracy/precision.
+> Project was further enlarged in 6259 Algorithmic Trading II (https://bach.wu.ac.at/d/mvvz/course/6259/26S/) with ML (Random Forest) routing for choice of optimal regime (Uptrend/Downtrend/Sideways) and, based on identified regime, application of appropriate trading algorithm. Further work also includes addition of 50/50 weighted choice between regime results of RF and Gradient Boosted Trees (GBT) for trade-off between accuracy/precision.
 
 ---
 
