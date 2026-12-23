@@ -3,7 +3,7 @@
 clear, clc, close all
 
 % Path to my data
-%adress = '' % eg. /Users/sofiakarnauhova/Downloads/';
+%adress = '' 
 
 % DAX 30 Shares used for sensitivity analysis 
 % FTSname = 'CONTINENTAL AG ON_Daily.mat';
