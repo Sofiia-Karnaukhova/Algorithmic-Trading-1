@@ -1,6 +1,6 @@
 # SuperTrend + RSI Strategy (MATLAB)
 ## Author
-Sofiia Karnaukhova (h12322614), Vienna University of Economics and Business
+Sofiia Karnaukhova (h12322614) LinkedIn: www.linkedin.com/in/sofiia-karnaukhova, Vienna University of Economics and Business
 
 A rule-based long/short trading strategy that combines a volatility-adaptive trend filter (**SuperTrend**, ATR-based) with a momentum filter (**RSI**), plus stop-loss / take-profit exits. The repo contains the full research pipeline around it: parameter sensitivity analysis, in-sample vs. out-of-sample testing with several split schemes, and a forward-looking analysis with Monte Carlo simulation of trade sequences.
 
